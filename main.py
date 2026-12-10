@@ -6,6 +6,7 @@ years of watching — to /output/entry.txt.
 
 The line is baked into the program: no network, no input files, no
 arguments. The harness runs `python3 main.py` and reads /output/entry.txt.
+The joke lands because the Moon never missed a shift — and got souvenirs in return.
 """
 
 import os
